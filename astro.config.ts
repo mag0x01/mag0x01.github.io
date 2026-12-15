@@ -20,6 +20,7 @@ import {
   inlineTocDeprecation,
   rehypeInlineToc,
 } from "./src/utils/rehypeInlineToc";
+import { rehypeExternalLinks } from "./src/utils/rehypeExternalLinks";
 import config from "./astro-paper.config";
 
 export default defineConfig({
@@ -49,6 +50,7 @@ export default defineConfig({
         rehypeInlineToc,
         rehypeCallouts,
         rehypeTableWrapper,
+        rehypeExternalLinks,
       ],
     }),
     shikiConfig: {

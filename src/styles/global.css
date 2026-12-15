@@ -31,7 +31,19 @@
 }
 
 @utility active-nav {
-  @apply decoration-accent underline decoration-solid decoration-2 underline-offset-4;
+  @apply relative;
+}
+
+.active-nav::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 70%;
+  height: 2px;
+  transform: translate(-50%, 0.72rem);
+  border-radius: 1px;
+  background-color: var(--accent);
 }
 
 :target {

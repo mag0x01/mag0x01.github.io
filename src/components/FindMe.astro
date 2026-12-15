@@ -1,0 +1,33 @@
+---
+import LinkButton from "./LinkButton.astro";
+import WebsiteIcon from "@/assets/icons/socials/website.svg";
+import GithubIcon from "@/assets/icons/socials/github.svg";
+import LinkedinIcon from "@/assets/icons/socials/linkedin.svg";
+
+const links = [
+  { url: "https://securired.com", title: "SecuriRed", Icon: WebsiteIcon },
+  { url: "https://github.com/mag0x01", title: "GitHub", Icon: GithubIcon },
+  {
+    url: "https://www.linkedin.com/in/vasile-fetcu-80b313185/",
+    title: "LinkedIn",
+    Icon: LinkedinIcon,
+  },
+];
+---
+
+<div class="mt-2 flex flex-wrap items-center gap-1">
+  {
+    links.map(({ url, title, Icon }) => (
+      <LinkButton
+        href={url}
+        class="p-2 hover:rotate-6 sm:p-1"
+        title={title}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <Icon class="inline-block size-6 scale-125 fill-transparent stroke-current stroke-2 opacity-90 sm:scale-110" />
+        <span class="sr-only">{title}</span>
+      </LinkButton>
+    ))
+  }
+</div>
