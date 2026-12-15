@@ -4,7 +4,7 @@ description: "mag0x01 — offensive security engineer and AI security SME."
 ---
 
 I'm **mag0x01** — an offensive security engineer and **AI Security SME**. I run
-[SecuRired](https://securired.com), where I do penetration testing and security assessments
+[SecuriRed](https://securired.com), where I do penetration testing and security assessments
 across web, mobile, Active Directory and AI/LLM infrastructure.
 
 This site is my technical notebook: research I think is worth sharing, not a changelog of

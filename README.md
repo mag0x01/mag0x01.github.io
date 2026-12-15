@@ -159,7 +159,14 @@ If you have any suggestions/feedback, you can contact me via [my email](mailto:s
 
 ## 📜 License
 
-Licensed under the MIT License, Copyright © 2026
+This project has two layers:
+
+- **Code / theme** — Licensed under the **MIT License**. Built on
+  [AstroPaper](https://github.com/satnaing/astro-paper) by Sat Naing (MIT, © 2023 Sat Naing); that
+  notice is retained in [`LICENSE`](./LICENSE). Modifications © 2026 mag0x01.
+- **Content** — All blog posts and written content under `src/content/` are licensed
+  **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)** © 2026 mag0x01. You may share
+  and adapt with attribution, **non-commercially**.
 
 ---
 
