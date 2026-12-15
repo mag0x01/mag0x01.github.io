@@ -24,6 +24,7 @@ everything I touch.
 
 - Company: [securired.com](https://securired.com)
 - GitHub: [@mag0x01](https://github.com/mag0x01)
+- LinkedIn: [Vasile Fetcu](https://www.linkedin.com/in/vasile-fetcu-80b313185/)
 
 > Everything here is for education and authorized testing only. Don't point it at systems you don't
 > have permission to test.

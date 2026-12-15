@@ -30,14 +30,20 @@ export default defineAstroPaperConfig({
     toc: true,
   },
   // TODO: fill in a real contact email / add linkedin, x, etc. Icon names must
-  // exist in src/assets/icons/socials. github + mail are safe defaults.
+  // exist in src/assets/icons/socials (github, linkedin, mail, x, ...).
   socials: [
     { name: "github", url: "https://github.com/mag0x01" },
-    { name: "mail", url: "mailto:contact@securired.com" },
+    {
+      name: "linkedin",
+      url: "https://www.linkedin.com/in/vasile-fetcu-80b313185/",
+    },
   ],
   shareLinks: [
     { name: "x", url: "https://x.com/intent/post?url=" },
-    { name: "telegram", url: "https://t.me/share/url?url=" },
+    {
+      name: "linkedin",
+      url: "https://www.linkedin.com/sharing/share-offsite/?url=",
+    },
     { name: "mail", url: "mailto:?subject=See%20this%20post&body=" },
   ],
 });
